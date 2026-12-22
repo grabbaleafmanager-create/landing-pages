@@ -64,7 +64,7 @@ if ($token === '' || strpos($token, 'PASTE_') === 0) {
     unavailable();
 }
 
-$event = eventbrite('/', $token);
+$event = eventbrite('/?expand=venue', $token);
 $description = $event ? eventbrite('/description/', $token) : null;
 
 if (!$description || empty($event['name']['text']) || empty($event['start']['local'])) {
@@ -73,10 +73,27 @@ if (!$description || empty($event['name']['text']) || empty($event['start']['loc
     unavailable();
 }
 
+// venue is optional: an event can be online or have no place set yet
+$venue = null;
+$v = $event['venue'] ?? null;
+if (is_array($v) && !empty($v['address'])) {
+    $a = $v['address'];
+    $cityLine = trim(($a['city'] ?? '') . (empty($a['region']) ? '' : ', ' . $a['region']) . ' ' . ($a['postal_code'] ?? ''));
+    $lines = array_values(array_filter([$a['address_1'] ?? '', $a['address_2'] ?? '', $cityLine]));
+    if ($lines) {
+        $venue = [
+            'name'  => (string) ($v['name'] ?? ''),
+            'lines' => $lines,
+            'map'   => implode(' ', $lines),
+        ];
+    }
+}
+
 $body = json_encode([
     'ok'          => true,
     'name'        => $event['name']['text'],
     'start'       => $event['start']['local'], // the event's own time zone, e.g. 2027-04-20T20:00:00
+    'venue'       => $venue,
     'description' => (string) ($description['description'] ?? ''),
 ]);
 @file_put_contents(CACHE_FILE, $body, LOCK_EX);

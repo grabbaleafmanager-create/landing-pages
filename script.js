@@ -478,11 +478,25 @@ async function showEventDetails() {
     const date = /^(\d{4})-(\d{2})-(\d{2})/.exec(details.start);
     if (date) {
       const [, year, month, day] = date.map(Number);
-      document.getElementById('eventDate').textContent = `${month}.${day}.${year}`;
+      // "April 20, 2027", the same format as the text already in index.html
+      const monthName = new Date(Date.UTC(year, month - 1, day)).toLocaleString('en-US', { month: 'long', timeZone: 'UTC' });
+      document.getElementById('eventDate').textContent = `${monthName} ${day}, ${year}`;
       const dayPart = document.createElement('span');
       dayPart.className = 'day';
       dayPart.textContent = day;
-      document.getElementById('presaleDate').replaceChildren(`${month}/`, dayPart, `/${year}`);
+      document.getElementById('presaleDate').replaceChildren(`${monthName} `, dayPart, `, ${year}`);
+    }
+
+    // venue: name, then the address as a Google Maps link (the text in index.html stays if there's none)
+    const venue = details.venue;
+    if (venue && Array.isArray(venue.lines) && venue.lines.length) {
+      const link = document.createElement('a');
+      link.href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(venue.map);
+      link.target = '_blank';
+      link.rel = 'noopener';
+      venue.lines.forEach((line, i) => { if (i) link.append(document.createElement('br')); link.append(line); });
+      const parts = venue.name ? [venue.name, document.createElement('br'), link] : [link];
+      document.getElementById('eventVenue').replaceChildren(...parts);
     }
 
     const description = document.createDocumentFragment();
