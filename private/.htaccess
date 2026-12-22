@@ -1,0 +1,2 @@
+# Safety net: if this folder ever ends up inside the website folder, block every request to it.
+Require all denied
