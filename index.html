@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Grabba Gang 4:20 Party - Early Bird tickets now available</title>
+  <meta name="description"
+    content="Grabba Gang's 4:20 Party is back April 20, 2027 in Wynwood, Miami. Early Bird tickets are on sale now. Get first in line.">
+  <link rel="canonical" href="https://grabbagang.com/420party/">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#000000">
+  <meta name="author" content="Grabba Gang">
+
+  <!-- Open Graph / social sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Grabba Gang">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://grabbagang.com/420party/">
+  <meta property="og:title" content="Grabba Gang 4:20 Party - Early Bird tickets now available">
+  <meta property="og:description"
+    content="The 4:20 Party is back April 20, 2027 in Wynwood, Miami. Early Bird tickets are on sale now.">
+  <meta property="og:image" content="https://grabbagang.com/420party/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Grabba Gang 4:20 logo on black">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Grabba Gang 4:20 Party - Early Bird tickets now available">
+  <meta name="twitter:description"
+    content="The 4:20 Party is back April 20, 2027 in Wynwood, Miami. Early Bird tickets are on sale now.">
+  <meta name="twitter:image" content="https://grabbagang.com/420party/images/og-image.jpg">
+  <meta name="twitter:image:alt" content="Grabba Gang 4:20 logo on black">
+
+  <!-- icons -->
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+  <!-- connect early to the font and checkout hosts -->
+  <link rel="preconnect" href="https://use.typekit.net" crossorigin>
+  <link rel="preconnect" href="https://p.typekit.net" crossorigin>
+  <link rel="preconnect" href="https://www.eventbrite.com">
+  <link rel="preload" as="image" href="images/grabba-leaf.png">
+  <link rel="stylesheet" href="https://use.typekit.net/ain5tqv.css">
+  <link rel="stylesheet" href="styles.css?v=77">
+
+  <!-- structured data: lets search engines show the event -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Grabba Gang 420 Party 2027",
+        "description": "Grabba Gang 4:20 – 20th Anniversary Edition. This year marks a very special milestone as we celebrate 20 years of Grabba Leaf, bringing together our community for a landmark anniversary edition of our annual 4:20 celebration at Unlocked in Wynwood, Miami. This event is exclusively 21+; a valid government-issued ID is required.",
+    "startDate": "2027-04-20T20:00:00-04:00",
+    "endDate": "2027-04-20T22:00:00-04:00",
+    "typicalAgeRange": "21-",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Unlocked Wynwood",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2136 NW 1st Ave",
+        "addressLocality": "Miami",
+        "addressRegion": "FL",
+        "postalCode": "33127",
+        "addressCountry": "US"
+      }
+    },
+    "image": ["https://grabbagang.com/420party/images/og-image.jpg"],
+    "organizer": {
+      "@type": "Organization",
+      "name": "Grabba Gang",
+      "url": "https://grabbagang.com/"
+    },
+    "offers": {
+      "@type": "Offer",
+      "name": "Early Bird",
+      "url": "https://grabbagang.com/420party/#tickets",
+      "price": "20.00",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock"
+    }
+  }
+  </script>
+</head>
+
+<body>
+  <main>
+    <h1 class="visually-hidden">Grabba Gang 420 Party 2027 – April 20, 2027, Wynwood, Miami. Early Bird tickets on sale
+      now.</h1>
+    <section class="video-section">
+      <video id="hero" muted playsinline preload="auto" aria-hidden="true"></video>
+
+      <canvas class="smoke" id="smoke" aria-hidden="true"></canvas>
+
+      <!-- the only sound on the page: the video stays muted -->
+      <audio id="soundtrack" src="media/Grabba%20Leaf%20420%20_25.mp3" preload="auto"></audio>
+
+      <button class="sound-toggle" id="soundToggle" type="button" aria-label="Unmute">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 9v6h4l5 5V4L7 9H3z" />
+          <path class="waves" d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13" />
+        </svg>
+      </button>
+
+      <button class="cta tickets-button" id="ticketsButton" type="button">Tickets On Sale Now</button>
+
+      <!-- fades in over the video when it ends -->
+      <img class="end-bg" id="endBg" src="images/2027_420%20party%20Background%20Artwork.png" alt="" aria-hidden="true">
+
+      <div class="overlay show solid" id="overlay">
+        <!-- artwork behind the intro; fades out as the video starts -->
+        <img class="intro-bg show" id="introBg" src="images/2027_420%20party%20Background%20Artwork.png" alt="" aria-hidden="true">
+        <div id="presents">
+          <img class="reveal" id="presentsLogo" src="images/grabba-leaf.png" alt="Grabba Leaf">
+          <p class="reveal" id="presentsText">presents</p>
+        </div>
+        <div id="breakIntro">
+          <img class="reveal" id="introLogo" src="images/420.png" alt="Grabba Gang 4:20">
+          <h2 class="reveal" id="introText">Coming in <span class="event">2027</span></h2>
+        </div>
+        <div id="breakAnniversary" hidden>
+          <div class="reveal" id="anniversaryText">
+            <h2>20th Anniversary Edition.</h2>
+            <h2>Bigger and Better.</h2>
+          </div>
+        </div>
+        <div class="loader" id="loader" hidden role="progressbar" aria-label="Loading video" aria-valuemin="0"
+          aria-valuemax="100" aria-valuenow="0">
+          <div class="loader-bar">
+            <div id="loaderFill"></div>
+          </div>
+          <p id="loaderText">0% loaded</p>
+        </div>
+        <div id="breakPresale" hidden>
+          <img src="images/420.png" alt="Grabba Gang 4:20">
+          <h2 class="event"><span id="presaleDate">April <span class="day">20</span>, 2027</span> <br />Wynwood Miami</h2>
+          <h2>Early Bird tickets on sale now</h2>
+          <button class="cta" id="presaleCta" type="button">Get Tickets</button>
+          <button class="replay" id="replayButton" type="button" hidden aria-label="Replay">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 5V2L7 6l5 4V7a6 6 0 1 1-6 6H4a8 8 0 1 0 8-8z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- step-and-repeat: every other row is offset by half a tile -->
+    <div class="tickets-wrap">
+      <div class="tear" aria-hidden="true"></div>
+      <section class="tickets-section" id="tickets">
+        <svg class="repeat-section" role="img" aria-label="Grabba Gang">
+          <defs>
+            <pattern id="step-repeat" width="220" height="160" patternUnits="userSpaceOnUse"
+              patternTransform="rotate(-15)">
+              <image href="images/logo.png" x="35" y="17" width="150" height="46.3" />
+              <image href="images/logo.png" x="-75" y="97" width="150" height="46.3" />
+              <image href="images/logo.png" x="145" y="97" width="150" height="46.3" />
+            </pattern>
+          </defs>
+          <rect width="100%" height="100%" fill="url(#step-repeat)" opacity="0.25" />
+        </svg>
+
+        <div class="tickets-content">
+          <img class="tickets-logo" src="images/420.png" alt="Grabba Gang 4:20">
+          <h2 class="tickets-heading">Be first in line</h2>
+          <div class="tickets-columns">
+            <div class="tickets-left">
+              <div class="tickets-info">
+            <div class="info-row">
+              <svg class="info-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 16H5V10h14v10zM5 8V6h14v2H5z"/></svg>
+              <div class="info-body"><span class="info-date" id="eventDate">4.20.2027</span></div>
+            </div>
+            <div class="info-row">
+              <svg class="info-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
+              <div class="info-body">
+                
+                <p class="tickets-address">Unlocked <br /><a
+                href="https://www.google.com/maps/search/?api=1&amp;query=2136+NW+1st+Ave+Miami+FL+33127"
+                target="_blank" rel="noopener">2136 NW 1st Ave, Miami, FL 33127<br>Wynwood Arts District</a></p>
+              </div>
+            </div>
+            <div class="info-row">
+              <svg class="info-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+              <div class="info-body"><span>Ages 21+</span></div>
+            </div>
+            <div class="info-row">
+              <svg class="info-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11h-2z"/></svg>
+              <div class="info-body"><span>Lineup TBA</span></div>
+            </div>
+          </div>
+            </div>
+            <div class="tickets-right">
+          <!-- opens the Eventbrite checkout as a pop-up; the bottom and final-break ticket buttons open it too -->
+          <button class="buy-button" id="eventbrite-widget-modal-trigger-2006449130361" type="button">Buy Tickets</button>
+            </div>
+          </div>
+
+          <form class="signup" id="signup" action="subscribe.php" method="post" novalidate>
+                <p>Be the first to hear about the lineup announcements and other updates.</p>
+                <div class="signup-row">
+                  <label class="visually-hidden" for="signupEmail">Email address</label>
+                  <input id="signupEmail" name="email" type="email" inputmode="email" autocomplete="email"
+                    placeholder="Your email" maxlength="254" required>
+                  <!-- hidden from people; bots fill it in and get ignored -->
+                  <input class="visually-hidden" name="company" type="text" tabindex="-1" autocomplete="off"
+                    aria-hidden="true">
+                  <button class="signup-button" type="submit">Sign up</button>
+                </div>
+                <p class="signup-message" id="signupMessage" role="status" aria-live="polite"></p>
+                <p class="signup-fine">By signing up you agree to receive emails from Grabba Gang. Unsubscribe anytime.
+                </p>
+              </form>
+
+          <!-- name and description are replaced with the Eventbrite ones (eventbrite.php); this text shows if that fails -->
+          <article class="event-info">
+            <p class="event-eyebrow">420 Party hosted by Grabba Gang</p>
+            <h2 id="eventName">Grabba Gang 4:20 – 20th Anniversary Edition</h2>
+            <div id="eventDescription">
+            <p>This year marks a very special milestone as we celebrate 20 years of Grabba Leaf, bringing together our community for a landmark anniversary edition of our annual 4:20 celebration. Join us for an unforgettable evening of music, culture, and good vibes at Unlocked in Wynwood, Miami, as we commemorate two decades of Grabba Leaf and the people who have been part of our journey.</p>
+            <p>Get ready for an evening filled with entertainment, special anniversary experiences, and sounds from talented DJs. We're celebrating 20 years in a big way, with more event announcements and surprises coming soon!</p>
+            <h3>Event Information</h3>
+            <p>Join us on April 20, 2027, at Unlocked in Wynwood, Miami, FL. This event is exclusively 21+, and all attendees must present a valid government-issued ID and undergo a security check upon entry. Paid parking options are available throughout the Wynwood area.</p>
+            </div>
+            <!-- the pictures from the Eventbrite description are moved here (script.js) -->
+            <div class="gallery" id="gallery" hidden></div>
+          </article>
+
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- full-size view of a gallery picture (script.js) -->
+  <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+    <button class="lb-btn lb-close" type="button" aria-label="Close">&times;</button>
+    <button class="lb-btn lb-prev" type="button" aria-label="Previous photo">&#8249;</button>
+    <img id="lightboxImg" src="" alt="">
+    <button class="lb-btn lb-next" type="button" aria-label="Next photo">&#8250;</button>
+  </dialog>
+
+  <noscript>
+    <p class="visually-hidden">Grabba Gang 420 Party 2027 – April 20, 2027, Wynwood, Miami. Early Bird tickets: <a
+        href="https://www.eventbrite.com/e/grabba-gang-420-party-2027-tickets-2006449130361" rel="noopener noreferrer" target="_blank">buy on Eventbrite</a>.</p>
+  </noscript>
+  <script src="https://www.eventbrite.com/static/widgets/eb_widgets.js"></script>
+  <script src="script.js?v=76"></script>
+  <script src="frames.js?v=73"></script>
+  <!-- smoke hidden for now; uncomment to show -->
+  <!-- <script src="smoke.js"></script> -->
+</body>
+
+</html>

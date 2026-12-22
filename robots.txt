@@ -1,0 +1,6 @@
+# This file only works at the root of the domain: https://grabbagang.com/robots.txt
+# If that file already exists, add the Sitemap line below to it instead of replacing it.
+User-agent: *
+Allow: /
+
+Sitemap: https://grabbagang.com/420party/sitemap.xml
